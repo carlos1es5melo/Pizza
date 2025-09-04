@@ -1,0 +1,21 @@
+body{
+    margin-top: 2rem;
+    margin-left: 2rem;
+    text-align: center;
+    background: linear-gradient(to right, rgb(34, 179, 34),rgb(26, 206, 26),whitesmoke, rgb(255, 65, 65),rgb(177, 35, 35));
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a{
+    font-size: 0.9rem;
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+}
+
+a:hover{
+    background-color: rgba(0, 128, 0, 0.3);
+    padding: 8px 4px;
+    cursor: pointer;
+    border-radius: 8px;
+}
